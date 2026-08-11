@@ -1,0 +1,49 @@
+{
+  "snapshot_id": "SS-002",
+  "captured_at": "2026-07-03T00:00:00Z",
+  "services": [
+    {
+      "name": "api",
+      "status": "healthy",
+      "latency_ms": 34
+    },
+    {
+      "name": "auth",
+      "status": "healthy",
+      "latency_ms": 27
+    },
+    {
+      "name": "orders",
+      "status": "degraded",
+      "latency_ms": 388
+    },
+    {
+      "name": "tracking",
+      "status": "healthy",
+      "latency_ms": 63
+    },
+    {
+      "name": "documents",
+      "status": "healthy",
+      "latency_ms": 36
+    },
+    {
+      "name": "notifications",
+      "status": "healthy",
+      "latency_ms": 27
+    },
+    {
+      "name": "reporting",
+      "status": "healthy",
+      "latency_ms": 69
+    }
+  ],
+  "configuration": {
+    "AUTH_SERVICE_URL": "present",
+    "ORDER_SERVICE_URL": "present",
+    "TRACKING_SERVICE_URL": "present",
+    "DOCUMENT_STORE_PATH": "present",
+    "ORDERS_DB_PATH": "missing",
+    "REPORTING_DB_PATH": "present"
+  }
+}

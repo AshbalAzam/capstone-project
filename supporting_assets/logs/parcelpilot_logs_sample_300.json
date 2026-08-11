@@ -1,0 +1,2702 @@
+[
+  {
+    "timestamp": "2026-07-01T08:00:00Z",
+    "service": "orders",
+    "level": "ERROR",
+    "code": "ORD-409",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 583,
+    "message": "MIGRATION_MISMATCH: expected schema version 8, found 7"
+  },
+  {
+    "timestamp": "2026-07-01T08:00:55Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 305,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:01:50Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1136,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:02:45Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 884,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:03:40Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 211,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:04:35Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1054,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:05:30Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1169,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:06:25Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 879,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:07:20Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 589,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:08:15Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 346,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:09:10Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 716,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:10:05Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 460,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:11:00Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 229,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:11:55Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 218,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:12:50Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 561,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:13:45Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 960,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:14:40Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 795,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:15:35Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 620,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:16:30Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 760,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:17:25Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 162,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:18:20Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 612,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:19:15Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 226,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:20:10Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 948,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:21:05Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 353,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:22:00Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 449,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:22:55Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 166,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:23:50Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1113,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:24:45Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 354,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:25:40Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 572,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:26:35Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 469,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:27:30Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 134,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:28:25Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 666,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:29:20Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 155,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:30:15Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 664,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:31:10Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 830,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:32:05Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 312,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:33:00Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 525,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:33:55Z",
+    "service": "reporting",
+    "level": "ERROR",
+    "code": "RPT-504",
+    "endpoint": "/reports/volume",
+    "duration_ms": 558,
+    "message": "QUERY_TIMEOUT: report query exceeded configured timeout"
+  },
+  {
+    "timestamp": "2026-07-01T08:34:50Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 897,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:35:45Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 761,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:36:40Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1063,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:37:35Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 116,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:38:30Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 333,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:39:25Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 884,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:40:20Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 808,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:41:15Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 978,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:42:10Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1153,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:43:05Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 254,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:44:00Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 566,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:44:55Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 248,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:45:50Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 343,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:46:45Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 559,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:47:40Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1059,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:48:35Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1059,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:49:30Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 333,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:50:25Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1124,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:51:20Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 21,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:52:15Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1020,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:53:10Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 763,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:54:05Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 510,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:55:00Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1181,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:55:55Z",
+    "service": "orders",
+    "level": "ERROR",
+    "code": "ORD-409",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1015,
+    "message": "MIGRATION_MISMATCH: expected schema version 8, found 7"
+  },
+  {
+    "timestamp": "2026-07-01T08:56:50Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1110,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:57:45Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 282,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:58:40Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1145,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T08:59:35Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1100,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:00:30Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 886,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:01:25Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 431,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:02:20Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 837,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:03:15Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 917,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:04:10Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 267,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:05:05Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 151,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:06:00Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1154,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:06:55Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 471,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:07:50Z",
+    "service": "orders",
+    "level": "ERROR",
+    "code": "ORD-500",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 140,
+    "message": "DB_OPEN_FAILED: database path is missing"
+  },
+  {
+    "timestamp": "2026-07-01T09:08:45Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 84,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:09:40Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 165,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:10:35Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 590,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:11:30Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 458,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:12:25Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1189,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:13:20Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 517,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:14:15Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 853,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:15:10Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 218,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:16:05Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 745,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:17:00Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 976,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:17:55Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 221,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:18:50Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 714,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:19:45Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 529,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:20:40Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1118,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:21:35Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 884,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:22:30Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 967,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:23:25Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 927,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:24:20Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 220,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:25:15Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 50,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:26:10Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 360,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:27:05Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1005,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:28:00Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 140,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:28:55Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 24,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:29:50Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 951,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:30:45Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1158,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:31:40Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 337,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:32:35Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 465,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:33:30Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 1130,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:34:25Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 137,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:35:20Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 996,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:36:15Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 342,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:37:10Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 184,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:38:05Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 160,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:39:00Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 501,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:39:55Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1186,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:40:50Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 101,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:41:45Z",
+    "service": "orders",
+    "level": "ERROR",
+    "code": "ORD-409",
+    "endpoint": "/orders/ORD-1101/documents",
+    "duration_ms": 1177,
+    "message": "MIGRATION_MISMATCH: expected schema version 8, found 7"
+  },
+  {
+    "timestamp": "2026-07-01T09:42:40Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 554,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:43:35Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 508,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:44:30Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 288,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:45:25Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 956,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:46:20Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 39,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:47:15Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 1173,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:48:10Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1121,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:49:05Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 563,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:50:00Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 160,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:50:55Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 603,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:51:50Z",
+    "service": "tracking",
+    "level": "WARN",
+    "code": "TRK-206",
+    "endpoint": "/orders/ORD-1101/documents",
+    "duration_ms": 1132,
+    "message": "PARTIAL_EVENTS: carrier returned incomplete tracking history"
+  },
+  {
+    "timestamp": "2026-07-01T09:52:45Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1103,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:53:40Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 633,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:54:35Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 295,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:55:30Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 239,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:56:25Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 338,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:57:20Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 451,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:58:15Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 436,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T09:59:10Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1055,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:00:05Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 124,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:01:00Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 586,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:01:55Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 703,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:02:50Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 556,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:03:45Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1149,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:04:40Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1168,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:05:35Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 174,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:06:30Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1137,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:07:25Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1151,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:08:20Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 281,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:09:15Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 766,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:10:10Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 752,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:11:05Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 230,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:12:00Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 852,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:12:55Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 504,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:13:50Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 382,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:14:45Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 387,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:15:40Z",
+    "service": "auth",
+    "level": "ERROR",
+    "code": "AUTH-503",
+    "endpoint": "/orders/ORD-1101/documents",
+    "duration_ms": 528,
+    "message": "AUTH_UNAVAILABLE: dependency connection failed"
+  },
+  {
+    "timestamp": "2026-07-01T10:16:35Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 241,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:17:30Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 983,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:18:25Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 962,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:19:20Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 486,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:20:15Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 415,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:21:10Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 590,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:22:05Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 591,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:23:00Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 838,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:23:55Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 698,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:24:50Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 554,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:25:45Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 563,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:26:40Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 909,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:27:35Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 913,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:28:30Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 256,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:29:25Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 409,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:30:20Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 913,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:31:15Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 1122,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:32:10Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 765,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:33:05Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 696,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:34:00Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 275,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:34:55Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1058,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:35:50Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 688,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:36:45Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1155,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:37:40Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 881,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:38:35Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 376,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:39:30Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 636,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:40:25Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 20,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:41:20Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 450,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:42:15Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 679,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:43:10Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 925,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:44:05Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1066,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:45:00Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 193,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:45:55Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 706,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:46:50Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 655,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:47:45Z",
+    "service": "tracking",
+    "level": "ERROR",
+    "code": "TRK-504",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 321,
+    "message": "CARRIER_TIMEOUT: carrier request exceeded timeout"
+  },
+  {
+    "timestamp": "2026-07-01T10:48:40Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 521,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:49:35Z",
+    "service": "notifications",
+    "level": "WARN",
+    "code": "NTF-429",
+    "endpoint": "/reports/volume",
+    "duration_ms": 169,
+    "message": "QUEUE_BACKLOG: oldest pending item exceeded threshold"
+  },
+  {
+    "timestamp": "2026-07-01T10:50:30Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1198,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:51:25Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1032,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:52:20Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 322,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:53:15Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 238,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:54:10Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 468,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:55:05Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 971,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:56:00Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 530,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:56:55Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 954,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:57:50Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1107,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:58:45Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 669,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T10:59:40Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1053,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:00:35Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 933,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:01:30Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 941,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:02:25Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 587,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:03:20Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 1012,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:04:15Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 582,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:05:10Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 605,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:06:05Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 707,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:07:00Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 185,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:07:55Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 493,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:08:50Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 458,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:09:45Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 854,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:10:40Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 974,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:11:35Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 443,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:12:30Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 817,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:13:25Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 60,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:14:20Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 799,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:15:15Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 740,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:16:10Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 878,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:17:05Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 471,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:18:00Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 578,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:18:55Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 79,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:19:50Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 848,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:20:45Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 977,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:21:40Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 1113,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:22:35Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1175,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:23:30Z",
+    "service": "orders",
+    "level": "ERROR",
+    "code": "ORD-500",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 897,
+    "message": "DB_OPEN_FAILED: database path is missing"
+  },
+  {
+    "timestamp": "2026-07-01T11:24:25Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 392,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:25:20Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 796,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:26:15Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 951,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:27:10Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 796,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:28:05Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 536,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:29:00Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 983,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:29:55Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 126,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:30:50Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 160,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:31:45Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 83,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:32:40Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 61,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:33:35Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 508,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:34:30Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 254,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:35:25Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 972,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:36:20Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 775,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:37:15Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 254,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:38:10Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 657,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:39:05Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 72,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:40:00Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 788,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:40:55Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 175,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:41:50Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 228,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:42:45Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 267,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:43:40Z",
+    "service": "orders",
+    "level": "ERROR",
+    "code": "ORD-500",
+    "endpoint": "/login",
+    "duration_ms": 1111,
+    "message": "DB_OPEN_FAILED: database path is missing"
+  },
+  {
+    "timestamp": "2026-07-01T11:44:35Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 161,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:45:30Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 45,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:46:25Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1023,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:47:20Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 761,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:48:15Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 333,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:49:10Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1088,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:50:05Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 1122,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:51:00Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 972,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:51:55Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 569,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:52:50Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 197,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:53:45Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 519,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:54:40Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1187,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:55:35Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 708,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:56:30Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 685,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:57:25Z",
+    "service": "tracking",
+    "level": "WARN",
+    "code": "TRK-206",
+    "endpoint": "/orders/ORD-1101/documents",
+    "duration_ms": 454,
+    "message": "PARTIAL_EVENTS: carrier returned incomplete tracking history"
+  },
+  {
+    "timestamp": "2026-07-01T11:58:20Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 717,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T11:59:15Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 585,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:00:10Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1078,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:01:05Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 514,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:02:00Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1020,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:02:55Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 995,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:03:50Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 937,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:04:45Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 210,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:05:40Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 848,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:06:35Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 647,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:07:30Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 775,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:08:25Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 1107,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:09:20Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1147,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:10:15Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 949,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:11:10Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 534,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:12:05Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 414,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:13:00Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1117,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:13:55Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 412,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:14:50Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 586,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:15:45Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 1094,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:16:40Z",
+    "service": "documents",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 225,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:17:35Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 626,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:18:30Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 387,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:19:25Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1113,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:20:20Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 113,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:21:15Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 618,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:22:10Z",
+    "service": "notifications",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1025,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:23:05Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 1195,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:24:00Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 1000,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:24:55Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 397,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:25:50Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024",
+    "duration_ms": 998,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:26:45Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 840,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:27:40Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 129,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:28:35Z",
+    "service": "auth",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/login",
+    "duration_ms": 1172,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:29:30Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/health",
+    "duration_ms": 528,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:30:25Z",
+    "service": "api",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 872,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:31:20Z",
+    "service": "tracking",
+    "level": "ERROR",
+    "code": "TRK-504",
+    "endpoint": "/reports/volume",
+    "duration_ms": 799,
+    "message": "CARRIER_TIMEOUT: carrier request exceeded timeout"
+  },
+  {
+    "timestamp": "2026-07-01T12:32:15Z",
+    "service": "tracking",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/orders/ORD-1024/tracking",
+    "duration_ms": 628,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:33:10Z",
+    "service": "reporting",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 898,
+    "message": "request completed"
+  },
+  {
+    "timestamp": "2026-07-01T12:34:05Z",
+    "service": "orders",
+    "level": "INFO",
+    "code": "OK",
+    "endpoint": "/reports/volume",
+    "duration_ms": 143,
+    "message": "request completed"
+  }
+]

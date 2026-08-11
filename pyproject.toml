@@ -1,0 +1,16 @@
+[project]
+name = "parcelpilot-troubleshooting-agent"
+version = "0.1.0"
+description = "AI Support Troubleshooting Agent for ParcelPilot"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+# Enable Pyflakes (F), Pycodestyle (E, W), Isort (I), and Pep8-naming (N)
+select = ["E", "F", "I", "N", "W"]
+ignore = []

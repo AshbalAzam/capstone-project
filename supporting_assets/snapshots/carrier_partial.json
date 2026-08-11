@@ -1,0 +1,437 @@
+{
+  "snapshot_id": "CARR-2",
+  "last_updated": "2026-07-10T10:00:00Z",
+  "status": "partial",
+  "orders": [
+    {
+      "order_id": "ORD-1000",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1001",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1002",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1003",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1004",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1005",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1006",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1007",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1008",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1009",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1010",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1011",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1012",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1013",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1014",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1015",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1016",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1017",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1018",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1019",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1020",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1021",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1022",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1023",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1024",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1025",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1026",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1027",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1028",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1029",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1030",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1031",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1032",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1033",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1034",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1035",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1036",
+      "events": []
+    },
+    {
+      "order_id": "ORD-1037",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1038",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1039",
+      "events": [
+        {
+          "status": "picked_up",
+          "at": "2026-07-10T08:00:00Z"
+        },
+        {
+          "status": "in_transit",
+          "at": "2026-07-10T12:00:00Z"
+        }
+      ]
+    }
+  ]
+}
