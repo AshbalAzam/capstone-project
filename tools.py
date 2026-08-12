@@ -4,10 +4,8 @@ import json
 from pathlib import Path
 from dotenv import load_dotenv
 
-# Import the similarity search function from rag.py to avoid code duplication
 from rag import search_support_docs
 
-# Load environment variables
 load_dotenv()
 
 BASE_DIR = Path(__file__).resolve().parent

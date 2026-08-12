@@ -3,26 +3,16 @@ import sqlite3
 import uuid
 from pathlib import Path
 
-# Set up the database path relative to this file
 DB_PATH = Path(__file__).resolve().parent / "support.db"
 
-
 def get_connection():
-    """
-    Establishes a connection to the SQLite database.
-    Configures row_factory to sqlite3.Row for dictionary-like access.
-    Enforces SQLite foreign key constraints.
-    """
     conn = sqlite3.connect(str(DB_PATH))
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON;")
     return conn
 
-
 def init_db():
-    """
-    Initializes the database tables if they do not exist.
-    """
+  
     with get_connection() as conn:
         # 1. Sessions table
         conn.execute("""
@@ -73,9 +63,7 @@ def init_db():
 
 
 def ensure_session(session_id):
-    """
-    Ensures that a session entry exists in the sessions table.
-    """
+
     with get_connection() as conn:
         conn.execute(
             "INSERT OR IGNORE INTO sessions (session_id) VALUES (?)",
@@ -85,9 +73,7 @@ def ensure_session(session_id):
 
 
 def save_message(session_id, role, content):
-    """
-    Saves a chat message (user, assistant, or system) associated with a session.
-    """
+
     ensure_session(session_id)
     with get_connection() as conn:
         conn.execute(
@@ -96,11 +82,7 @@ def save_message(session_id, role, content):
         )
         conn.commit()
 
-
 def get_messages(session_id, limit=12):
-    """
-    Retrieves the last N messages for a session, returned in chronological order.
-    """
     with get_connection() as conn:
         # Retrieve the most recent messages first, limited by the limit parameter
         cursor = conn.execute(
@@ -128,18 +110,12 @@ def get_messages(session_id, limit=12):
 
 
 def generate_incident_id():
-    """
-    Generates a unique incident ID in the format INC-XXXXXXXX (e.g., INC-A12B34CD).
-    """
     unique_suffix = uuid.uuid4().hex[:8].upper()
     return f"INC-{unique_suffix}"
 
 
 def create_incident(session_id, summary):
-    """
-    Creates an incident entry for a session.
-    Returns the generated incident_id.
-    """
+
     ensure_session(session_id)
     incident_id = generate_incident_id()
     with get_connection() as conn:
@@ -155,9 +131,7 @@ def create_incident(session_id, summary):
 
 
 def incident_belongs_to_session(incident_id, session_id):
-    """
-    Checks if a given incident belongs to a specific session.
-    """
+
     with get_connection() as conn:
         cursor = conn.execute(
             "SELECT 1 FROM incidents WHERE incident_id = ? AND session_id = ?",
@@ -167,10 +141,6 @@ def incident_belongs_to_session(incident_id, session_id):
 
 
 def update_incident(incident_id, status, summary=None):
-    """
-    Updates the status and optional summary of an incident.
-    Updates the updated_at timestamp.
-    """
     with get_connection() as conn:
         if summary is not None:
             conn.execute(
@@ -194,9 +164,7 @@ def update_incident(incident_id, status, summary=None):
 
 
 def add_investigation_note(incident_id, action, evidence):
-    """
-    Adds a detailed troubleshooting log/note to an incident.
-    """
+
     with get_connection() as conn:
         conn.execute(
             """
@@ -209,10 +177,6 @@ def add_investigation_note(incident_id, action, evidence):
 
 
 def get_incident(incident_id):
-    """
-    Retrieves complete details of an incident including all investigation notes.
-    Returns None if the incident is not found.
-    """
     with get_connection() as conn:
         # Retrieve the incident details
         cursor = conn.execute(
@@ -237,10 +201,8 @@ def get_incident(incident_id):
 
 
 if __name__ == "__main__":
-    print("--- Starting Module 2 Standalone Test (database.py) ---")
-    
+        
     # 1. Initialize Database
-    print("Initializing SQLite Database...")
     init_db()
     
     # Clean up previous test runs if any

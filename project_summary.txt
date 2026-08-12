@@ -1,0 +1,266 @@
+ParcelPilot Support Troubleshooting Agent - Project Summary
+
+INTRODUCTION
+------------
+This project implements an AI-powered support troubleshooting agent for the fictional ParcelPilot platform.
+It is designed to take user input and diagnose platform issues by using service status snapshots, logs, documentation, runbooks, and incident history.
+
+The system is built around user-provided chat messages, and the main user-facing input is received through the FastAPI `/chat` endpoint.
+
+KEY MODULES
+-----------
+1. main.py
+2. ai.py
+3. database.py
+4. rag.py
+5. tools.py
+6. requirements.txt
+
+MODULE DETAILS
+--------------
+
+main.py
+-------
+Purpose:
+- Exposes a FastAPI app for user interaction.
+- Initializes the database and vector store on application startup.
+- Provides endpoints for chat, incident retrieval, service status, and health checks.
+
+How it works:
+- `database.init_db()` ensures SQLite tables exist.
+- `rag.build_vector_store()` builds or reuses the Chroma DB for document search.
+- `POST /chat` accepts `session_id`, `message`, and optional `incident_id` from the user.
+- It forwards the request to `ai.process_chat(...)` and returns a structured `ChatResponse`.
+- `GET /incidents/{incident_id}` returns incident details and investigation notes.
+- `GET /services/status` loads a snapshot JSON selected by the `ACTIVE_SNAPSHOT` environment variable.
+- `GET /health` returns a simple status check.
+
+Important note on user input:
+- `POST /chat` is the primary user input path.
+- The `session_id` and `message` fields are required and must be provided by the user.
+
+ai.py
+-----
+Purpose:
+- Manages AI decision-making, route classification, diagnosis, and tool execution.
+- Uses the Groq/OpenAI client to call an LLM with strict JSON schema validation.
+- Handles chat flow across three routes: normal reply, document search, and investigation.
+
+Components:
+- `RouterDecision`, `RewriteResult`, `ToolDecision`, `DiagnosisResult`: Pydantic models for structured LLM responses.
+- `call_llm_json()`: Sends prompts to the LLM and validates JSON output.
+- `route_request()`: Classifies messages into:
+    * `normal_reply`
+    * `document_search`
+    * `investigate`
+- `rewrite_query()`: Rewrites follow-up questions into standalone search queries when needed.
+- `generate_normal_reply()`: Responds to greetings or small talk without diagnostics.
+- `generate_document_answer()`: Answers general questions using retrieved documentation.
+- `decide_tool()`: Chooses the next diagnostic tool or decides to finish investigation.
+- `generate_diagnosis()`: Produces a final diagnosis report based on evidence collected.
+- `process_chat()`: Central function that orchestrates user message processing.
+
+Process flow in `process_chat()`:
+1. Read recent conversation history for the session.
+2. Save the user message into `messages`.
+3. Classify the message route.
+4. For `normal_reply`: generate chat response.
+5. For `document_search`: search RAG docs and answer from sources.
+6. For `investigate`: create or load an incident, run diagnostic tools, collect evidence, and produce a final answer.
+7. Save the assistant response and return structured output.
+
+Interactive behavior:
+- `ai.py` contains a CLI loop under `if __name__ == "__main__":` that prompts the user for input.
+- This confirms that the project can accept direct user input at runtime.
+
+Key user-input guarantee:
+- The agent only processes requests when a user message is provided.
+- The diagnostic loop depends on the user query and session history.
+
+database.py
+-----------
+Purpose:
+- Persist sessions, conversation history, incidents, and investigation notes in SQLite.
+- Support retrieval of session messages and incident details.
+
+Database tables:
+- `sessions(session_id PRIMARY KEY, created_at)`
+- `messages(id, session_id, role, content, created_at)`
+- `incidents(incident_id PRIMARY KEY, session_id, status, summary, created_at, updated_at)`
+- `investigation_notes(id, incident_id, action, evidence, created_at)`
+
+Functions:
+- `init_db()`: Creates tables if missing.
+- `ensure_session(session_id)`: Inserts session row if absent.
+- `save_message(session_id, role, content)`: Stores conversation turns.
+- `get_messages(session_id, limit)`: Returns the most recent chat history.
+- `generate_incident_id()`: Creates a unique incident identifier.
+- `create_incident(session_id, summary)`: Inserts a new incident row.
+- `incident_belongs_to_session(incident_id, session_id)`: Validates incident ownership.
+- `update_incident(incident_id, status, summary)`: Updates incident state.
+- `add_investigation_note(incident_id, action, evidence)`: Stores tool results.
+- `get_incident(incident_id)`: Retrieves incident and its notes.
+
+Behavior:
+- Conversation history is session-scoped, which prevents cross-session leakage.
+- Incidents are linked to sessions and can be queried by ID.
+
+rag.py
+------
+Purpose:
+- Build and query a retrieval-augmented generation (RAG) vector store from supporting assets.
+
+How it works:
+- Loads PDF files from `supporting_assets/docs`, `supporting_assets/runbooks`, `supporting_assets/incidents`.
+- Uses `PyPDFLoader` to parse PDF pages and attach metadata: source filename, category, page number.
+- Splits documents into chunks using `RecursiveCharacterTextSplitter`.
+- Embeds text chunks with `HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")`.
+- Stores embeddings persistently in `chroma_db/` via Chroma.
+- Provides `search_support_docs(query, k, category)` for similarity search.
+
+Behavior:
+- Builds the vector database only once if already persisted.
+- Searches optionally filter by category to target docs or incidents.
+- Returns results with content, source, category, page, and score.
+
+tools.py
+--------
+Purpose:
+- Provide helper tools for the AI agent to inspect service status, search docs, query logs, and find prior incidents.
+
+Tools provided:
+- `search_support_docs_tool(query, top_k)`: Wrapper over `rag.search_support_docs()`.
+- `check_service_status(service)`: Reads the active JSON snapshot and returns service health and configuration.
+- `search_logs(service, error_code, keyword, limit)`: Reads `supporting_assets/logs/parcelpilot_logs_1500.csv` and filters log rows.
+- `search_previous_incidents(query, top_k)`: Searches only incident documents.
+- `TOOLS`: Registry mapping tool names to functions.
+- `run_tool(tool_name, arguments)`: Executes a tool from the registry.
+
+Notes:
+- `check_service_status()` is case-insensitive when matching service names.
+- `search_logs()` supports filters for service, error code, or keyword and returns the latest matching entries.
+- `search_previous_incidents()` reuses the same vector search mechanism for historical incidents.
+
+requirements.txt
+----------------
+Key dependencies:
+- `fastapi`, `uvicorn`, `pydantic` for the API and data validation.
+- `openai`, `groq` to call the LLM.
+- `python-dotenv` to load `.env` variables.
+- `sentence-transformers`, `chromadb`, `pypdf`, `langchain` and related packages for RAG.
+- `ruff` for linting.
+
+DATA AND ASSETS
+---------------
+Supporting assets are stored under `supporting_assets/`:
+- `docs/`: Documentation PDFs used for RAG search.
+- `runbooks/`: Operational runbook PDFs.
+- `incidents/`: Incident report PDFs for historical similarity search.
+- `logs/parcelpilot_logs_1500.csv`: Event log data used by log search.
+- `snapshots/`: JSON files with service status snapshots.
+
+Configuration:
+- Environment variables are loaded from `.env` if present.
+- `ACTIVE_SNAPSHOT` controls which snapshot file is used for status checks.
+- `GROQ_API_KEY`, `GROQ_BASE_URL`, and `GROQ_MODEL` configure the LLM client.
+
+USER INPUT AND PROJECT FLOW
+--------------------------
+The project is driven by user input.
+
+Main user input flow:
+1. User sends a request to `POST /chat` with JSON containing `session_id` and `message`.
+2. `main.py` receives the request and calls `ai.process_chat()`.
+3. `ai.process_chat()` stores the message and uses the message text to decide how to respond.
+4. Based on the route, the agent may:
+   - respond normally,
+   - search documentation,
+   - or run diagnostic tools and create an incident.
+5. The assistant response and evidence are saved and returned to the client.
+
+Interactive CLI flow:
+- Running `python ai.py` starts an interactive loop that prompts the user for text input.
+- This confirms that user input is required and used directly in the agent workflow.
+
+When `investigate` route is selected:
+- The system can create a new incident or continue an existing one.
+- It runs up to five diagnostic tool steps using `tools.run_tool()`.
+- Evidence and actions are saved in SQLite for later review.
+
+PROJECT WORKING SUMMARY
+-----------------------
+1. Startup:
+   - `main.py` initializes the database and RAG vector store.
+   - `rag.py` loads documents, creates embeddings, and/or loads persisted Chroma data.
+2. User input is received through `/chat` or the interactive CLI.
+3. The AI router classifies the message as chat, document search, or investigation.
+4. For document search, the agent retrieves support documents from the vector store.
+5. For investigation, the agent runs tools to inspect service snapshots, logs, and incident history.
+6. Final answers are generated by the LLM using evidence from tools or documents.
+7. The system persists session history and incident investigation notes.
+
+CODE EXPLANATION
+----------------
+This section explains how the modules work together and why they are structured this way.
+
+main.py:
+- Acts as the application entry point.
+- Uses FastAPI to convert user HTTP requests into internal function calls.
+- Ensures the database and RAG index are ready before handling requests.
+- Exposes endpoints for chat and diagnostics.
+
+ai.py:
+- Contains the decision engine that routes user messages.
+- Uses structured JSON prompts with Pydantic validation to keep LLM output reliable.
+- Separates responsibilities:
+  * routing,
+  * query rewriting,
+  * document-based answering,
+  * tool selection,
+  * final diagnosis.
+- `process_chat()` is the central workflow function.
+- Tool loop prevents repeated identical calls and limits steps to avoid runaway behavior.
+
+database.py:
+- Keeps persistent data for conversation history and incident tracking.
+- Supports multi-session isolation.
+- Provides helper functions so other modules can read/write structured state.
+
+rag.py:
+- Implements RAG retrieval by indexing PDFs into a vector store.
+- Uses embedding-based search to support semantic queries.
+- Returns metadata-rich results so AI responses can cite sources.
+
+tools.py:
+- Encapsulates external diagnostic helpers.
+- Provides a consistent tool interface for AI-driven investigation.
+- Reads current snapshots and logs from local assets.
+- Offers a search registry so `ai.py` can dynamically call tools.
+
+Strong points of the design:
+- Clear separation between API, AI logic, storage, retrieval, and tools.
+- User input is required for all primary interactions.
+- Structured LLM prompting reduces hallucination risk.
+- Persistent SQLite storage supports incident history and session continuity.
+
+HOW TO RUN THE PROJECT
+----------------------
+1. Install dependencies from `requirements.txt`.
+2. Create a `.env` file with `GROQ_API_KEY`, `GROQ_BASE_URL`, and optionally `ACTIVE_SNAPSHOT`.
+3. Start the API server with `python main.py` or `uvicorn main:app --reload`.
+4. Send POST requests to `/chat` with JSON:
+   {
+     "session_id": "user-session-1",
+     "message": "My orders page shows an error",
+     "incident_id": null
+   }
+5. Use `GET /incidents/{incident_id}` to review incident details.
+6. Use `GET /services/status` to inspect the selected service snapshot.
+
+CONCLUSION
+----------
+This project is a user-driven support agent that requires explicit user messages to operate.
+It connects chat input to document and log search, service snapshots, and incident tracking.
+The architecture is modular, with each module focused on a single responsibility.
+
+The summary above describes the full working of the project and the code flow across all modules.

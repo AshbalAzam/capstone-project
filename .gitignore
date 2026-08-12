@@ -1,20 +1,16 @@
-# Python bytecode
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Environments
 .env
 .venv
 env/
 venv/
 ENV/
 
-# Databases & Vector store
 chroma_db/
 support.db
 
-# Project-specific caches/configs
 .ruff_cache/
 .pytest_cache/
 .vscode/
